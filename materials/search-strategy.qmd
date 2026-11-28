@@ -36,7 +36,7 @@ Platforms and search dates for the exports are to be added.
 
 **Limits.** The known sources date from 2007 to 2018, so the recall figure is for work published up to 2018. @chawinga2019 selected these sources under criteria that differ from this review's, and some fall outside its scope.
 
-**Peer review.** A McGill health sciences librarian reviewed the search approach on 27 October 2026.
+**Peer review.** A McGill health sciences librarian reviewed the search approach on 27 October 2026 and completed a PRESS review [@mcgowan2016] of the final search strings on 27 November 2026 ([PRESS form](press-review.pdf)). She found no revisions needed for the Boolean and proximity operators, the text words, the syntax or the limits, and suggested adding MeSH headings to the PubMed research terms. We kept the PubMed string to text words so that it searches the same terms as the Scopus and Web of Science strings.
 
 ## Search strings
 
