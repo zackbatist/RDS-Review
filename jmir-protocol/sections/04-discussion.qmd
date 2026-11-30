@@ -1,0 +1,48 @@
+### Anticipated Findings
+
+- What the review will produce:
+  - a taxonomy of factors (RQ2)
+  - the factors reported for health research (RQ1)
+  - how they differ from other fields (RQ3)
+- How the taxonomy will be used: annotation in the CITF-emails study. The Introduction gives the purpose, and this subsection says what the output will look like and how it can be used.
+- Keep it to expectations about the kind of output, not predicted results.
+
+### Comparison With Prior Work
+
+- Scope:
+  - Chawinga and Zinn: research data sharing across countries.
+  - Zuiderwijk: sharing and use of open research data.
+  - Perrier: qualitative studies of sharing and reuse.
+  - Fecher: drivers of academic data sharing.
+  - Health-specific reviews (Rowhani-Farid, Kalkman, Saulnier) cover parts of the topic.
+  - This review compares health research with other fields.
+
+- Method: where you differ from Cavallaro:
+  - bib-dedupe in place of Zotero
+  - a random seed sample of 200 in place of the first 5%
+  - the Callaghan and Müller-Hansen stopping rule in place of a fixed 30%
+
+### Strengths and Limitations
+
+- Strengths:
+  - The protocol is published before screening.
+  - The query was tested against known sources and peer reviewed with PRESS.
+  - Deduplication, screening counts and charting run from scripts and notebooks in a public repo.
+  - A statistical stopping rule, in place of a fixed cut-off.
+  - No language model makes eligibility, charting or synthesis decisions.
+  - Every OpenAlex value is checked by a person.
+
+- Limitations:
+  - one reviewer for ranked and full-text screening
+  - the stopping rule's limits
+  - database coverage and grey literature
+  - circular validation
+  - one charter for the taxonomy
+  - the language limit
+
+### Dissemination
+
+- the journal for the completed review
+- the website and repo as the public record
+- the charted data as a dataset
+- use of the taxonomy in subsequent work

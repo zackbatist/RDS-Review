@@ -30,6 +30,7 @@ bibliography: ../RDS-Review.bib
 csl: ../journal-of-medical-internet-research.csl
 lang: en-CA
 format:
+  html: default
   pdf:
     documentclass: article
     fontsize: 11pt
@@ -41,25 +42,13 @@ format:
     toc: false
 ---
 
+## Keywords
+
 ## Introduction
 
 ## Methods
 
-### Design
-
-### Eligibility Criteria
-
-### Information Sources and Search
-
-### Selection of Sources of Evidence
-
-### Data Charting
-
-### Synthesis
-
-### Artificial Intelligence
-
-### Ethical Considerations
+{{< include sections/02-methods.qmd >}}
 
 ## Results
 
@@ -73,6 +62,8 @@ format:
 
 ### Dissemination
 
+## Acknowledgments
+
 ## Funding
 
 ## Conflicts of Interest
@@ -81,16 +72,17 @@ format:
 
 ## Authors' Contributions
 
+## Generative AI Disclosure
+
 ## Abbreviations
 
 ## Multimedia Appendices
 
-- Multimedia Appendix 1: PRISMA-ScR checklist.
+- Multimedia Appendix 1: PRISMA-P checklist.
 - Multimedia Appendix 2: Search strings for PubMed, Scopus and Web of Science.
 - Multimedia Appendix 3: Charting form.
 - Multimedia Appendix 4: Screening guide.
-- Multimedia Appendix 5: Coding prompt (`coding_prompt.md`).
-- Multimedia Appendix 6: Scope prompt (`scope_prompt.md`).
+- Multimedia Appendix 5: Terms prompt (`terms_prompt.md`).
 
 ## References
 
