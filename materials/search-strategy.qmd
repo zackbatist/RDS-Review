@@ -6,7 +6,7 @@ This page records the search, as PRISMA-S requires [@rethlefsen2021]. The counts
 
 ## Query
 
-One query runs in Scopus, Web of Science, and PubMed. Its terms are a form of *share* within five words of *data*, the phrase "open data" and the phrase "research data management", each in the titles and abstracts of records that contain *research\** or *scienti\**. The search covers sources published from 2015 to 2025 in English and French, with no document type filter.
+One query runs in Scopus, Web of Science, and PubMed. Its terms are a form of *share* within five words of *data*, the phrase "open data" and the phrase "research data management", each in the titles, abstracts or author keywords of records that contain *research\** or *scienti\**. The search covers sources published from 2015 to 2025 in English and French, with no document type filter. The counts below come from searches on 26 November 2026 in every keyword field, `TITLE-ABS-KEY` in Scopus and `TS=` in Web of Science, and change when the exports run.
 
 | Database | Records | Known sources in the database | Matching the query |
 |:--|--:|--:|--:|
@@ -36,16 +36,16 @@ Platforms and search dates for the exports are to be added.
 
 **Limits.** The known sources date from 2007 to 2018, so the recall figure is for work published up to 2018. @chawinga2019 selected these sources under criteria that differ from this review's, and some fall outside its scope.
 
-**Peer review.** A McGill health sciences librarian reviewed the search approach on 27 October 2026 and completed a PRESS review [@mcgowan2016] of the final search strings on 27 November 2026 ([PRESS form](press-review.pdf)). She found no revisions needed for the Boolean and proximity operators, the text words, the syntax or the limits, and suggested adding MeSH headings to the PubMed research terms. We kept the PubMed string to text words so that it searches the same terms as the Scopus and Web of Science strings.
+**Peer review.** A McGill health sciences librarian reviewed the search approach on 27 October 2026 and completed a PRESS review [@mcgowan2016] of the final search strings on 27 November 2026 ([PRESS form](press-review.pdf)). She found no revisions needed for the Boolean and proximity operators, the text words, the syntax or the limits, and suggested adding MeSH headings to the PubMed research terms. We kept the PubMed string to text words so that it searches the same terms as the Scopus and Web of Science strings. After the review, the Scopus and Web of Science strings changed from `TITLE-ABS-KEY` and `TS=` to titles, abstracts and author keywords, the fields PubMed's `[tiab]` searches.
 
 ## Search strings
 
 ### Generic query
 
 ```text
-Title/abstract: shar* NEAR/5 data OR "open data" OR "research data management"
+Title/abstract/author keywords: shar* NEAR/5 data OR "open data" OR "research data management"
 AND
-Title/abstract: research* OR scienti*
+Title/abstract/author keywords: research* OR scienti*
 
 Limits: published 2015 to 2025; English or French
 ```
@@ -68,8 +68,10 @@ AND (english[la] OR french[la])
 ### Scopus
 
 ```text
-( TITLE-ABS-KEY ( shar* W/5 data ) OR TITLE-ABS-KEY ( "open data" OR "research data management" ) )
-AND TITLE-ABS-KEY ( research* OR scienti* )
+( TITLE-ABS ( shar* W/5 data ) OR AUTHKEY ( shar* W/5 data )
+  OR TITLE-ABS ( "open data" OR "research data management" )
+  OR AUTHKEY ( "open data" OR "research data management" ) )
+AND ( TITLE-ABS ( research* OR scienti* ) OR AUTHKEY ( research* OR scienti* ) )
 AND PUBYEAR > 2014 AND PUBYEAR < 2026
 AND LANGUAGE ( english OR french )
 ```
@@ -77,8 +79,11 @@ AND LANGUAGE ( english OR french )
 ### Web of Science
 
 ```text
-( TS=( shar* NEAR/5 data ) OR TS=( "open data" OR "research data management" ) )
-AND TS=( research* OR scienti* )
+( TI=( shar* NEAR/5 data ) OR AB=( shar* NEAR/5 data ) OR AK=( shar* NEAR/5 data )
+  OR TI=( "open data" OR "research data management" )
+  OR AB=( "open data" OR "research data management" )
+  OR AK=( "open data" OR "research data management" ) )
+AND ( TI=( research* OR scienti* ) OR AB=( research* OR scienti* ) OR AK=( research* OR scienti* ) )
 AND PY=(2015-2025)
 AND LA=(English OR French)
 ```

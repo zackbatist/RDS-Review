@@ -403,3 +403,10 @@ Search development is finished. Of the items listed here, five are done: the Art
 - **Subject headings.** She suggested adding unexploded MeSH headings for research, behavioral research, biomedical research, empirical research and interdisciplinary research to the PubMed research terms, and agreed that the MeSH headings for data sharing are not specific enough to add.
 - **Text words.** She noted that sources implying research without the words *research\** or *scienti\**, such as those on clinical trial data sharing, can be missed, with PMIDs 34044999 and 38249837 as examples. She found no obviously relevant studies that the searches miss in PubMed or Scopus.
 - **Decision.** Zack's decision: the PubMed string keeps to text words, so that it searches the same terms as the Scopus and Web of Science strings. The search strategy page records the review and the decision.
+
+## Search fields, 4 December 2026
+
+- **Fields.** Scopus's `TITLE-ABS-KEY` also searches indexed keywords, which include MeSH-derived index terms on MEDLINE records, and Web of Science's `TS=` also searches Keywords Plus. PubMed's `[tiab]` searches titles, abstracts and author keywords, and no PubMed field searches titles and abstracts alone. Zack's decision: all three databases search titles, abstracts and author keywords.
+- **Strings.** Scopus uses `TITLE-ABS` and `AUTHKEY`, and Web of Science uses `TI=`, `AB=` and `AK=`. The PubMed string is unchanged.
+- **Not yet run.** The Web of Science Starter API does not support `AB=` or `AK=`, so runs 4 to 6 repeat with the exports once the Expanded API is approved. Until then, their figures and the search strategy page's counts come from the searches of 26 November 2026.
+- **Text.** Notebook 00's setup cell builds the new field codes, and its section introduction and query table give them. The supplement's setup cell restores `TITLE-ABS-KEY` and `TS=` for the exploratory runs. The search strategy page and the protocol's search section give the new fields and strings, and the search strategy page's peer review paragraph records the change.
