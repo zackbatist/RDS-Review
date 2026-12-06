@@ -1,7 +1,7 @@
 # The charting form and the screening codes.
 #
 # codebook.qmd and materials/screening-guide.qmd print this file.
-# analysis/02-screening.ipynb and analysis/03-charting.ipynb check the data against it.
+# analysis/03-screening.ipynb and analysis/04-charting.ipynb check the data against it.
 # Change a variable, a value, or a code here and nowhere else.
 #
 # A variable with `values` is closed: it takes only those values, in lowercase.

@@ -24,11 +24,11 @@ Two checklists apply. Download the fillable versions, complete them for the manu
 | 11 | Data items | [Codebook](../../codebook.qmd) |
 | 12 | Critical appraisal of individual sources of evidence (optional) | Not done; see [Protocol, data charting](../../research-protocol.qmd#data-charting) |
 | 13 | Synthesis of results | [Protocol, synthesis](../../research-protocol.qmd#synthesis) |
-| 14 | Selection of sources of evidence | [04-synthesis](../../analysis/04-synthesis.ipynb), flow diagram |
-| 15 | Characteristics of sources of evidence | [03-charting](../../analysis/03-charting.ipynb), manuscript |
+| 14 | Selection of sources of evidence | [05-synthesis](../../analysis/05-synthesis.ipynb), flow diagram |
+| 15 | Characteristics of sources of evidence | [04-charting](../../analysis/04-charting.ipynb), manuscript |
 | 16 | Critical appraisal within sources of evidence (optional) | Applies only if appraisal is done |
-| 17 | Results of individual sources of evidence | [03-charting](../../analysis/03-charting.ipynb), `included_sources_clean.csv` |
-| 18 | Synthesis of results | [04-synthesis](../../analysis/04-synthesis.ipynb), manuscript |
+| 17 | Results of individual sources of evidence | [04-charting](../../analysis/04-charting.ipynb), `included_sources_clean.csv` |
+| 18 | Synthesis of results | [05-synthesis](../../analysis/05-synthesis.ipynb), manuscript |
 | 19 | Summary of evidence | Manuscript |
 | 20 | Limitations | Manuscript |
 | 21 | Conclusions | Manuscript |
@@ -52,5 +52,5 @@ Two checklists apply. Download the fillable versions, complete them for the manu
 | 12 | Updates | [Search strategy](../search-strategy.qmd) |
 | 13 | Dates of searches | [Search strategy](../search-strategy.qmd) |
 | 14 | Peer review | [Search strategy](../search-strategy.qmd) |
-| 15 | Total records | [01-deduplication](../../analysis/01-deduplication.ipynb) |
-| 16 | Deduplication | [01-deduplication](../../analysis/01-deduplication.ipynb) |
+| 15 | Total records | [02-deduplication](../../analysis/02-deduplication.ipynb) |
+| 16 | Deduplication | [02-deduplication](../../analysis/02-deduplication.ipynb) |

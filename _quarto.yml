@@ -48,10 +48,10 @@ website:
         href: analysis/index.qmd
         contents:
           - analysis/00_search-development/00-search-development.ipynb
-          - analysis/01-deduplication.ipynb
-          - analysis/02-screening.ipynb
-          - analysis/03-charting.ipynb
-          - analysis/04-synthesis.ipynb
+          - analysis/02-deduplication.ipynb
+          - analysis/03-screening.ipynb
+          - analysis/04-charting.ipynb
+          - analysis/05-synthesis.ipynb
 
 toc: true
 toc-depth: 3

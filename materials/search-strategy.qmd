@@ -2,7 +2,7 @@
 title: "Search strategy"
 ---
 
-This page records the search, as PRISMA-S requires [@rethlefsen2021]. The counts are the records each database returned before deduplication. [01-deduplication](../analysis/01-deduplication.ipynb) writes the identification counts for the flow diagram from the exports in `data/raw/search_exports/` once the exports are in.
+This page records the search, as PRISMA-S requires [@rethlefsen2021]. The counts are the records each database returned before deduplication. [02-deduplication](../analysis/02-deduplication.ipynb) writes the identification counts for the flow diagram from the exports in `data/raw/search_exports/` once the exports are in.
 
 ## Query
 

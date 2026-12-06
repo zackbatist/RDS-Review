@@ -18,7 +18,7 @@ Screening in ASReview stops on the statistical criterion of Callaghan and Mülle
 
 Each included report is assigned to a source of evidence. Reports of the same study share one `source_id`.
 
-Export the decisions as CSV files into `data/raw/screening_exports/`, whose [README](https://github.com/zackbatist/RDS-Review/blob/main/data/raw/screening_exports/README.md) gives the columns. [02-screening](../analysis/02-screening.ipynb) reads them.
+Export the decisions as CSV files into `data/raw/screening_exports/`, whose [README](https://github.com/zackbatist/RDS-Review/blob/main/data/raw/screening_exports/README.md) gives the columns. [03-screening](../analysis/03-screening.ipynb) reads them.
 
 ## Criteria
 
@@ -59,4 +59,4 @@ for r in book["exclusion_reasons"]:
     print(f"| `{r['code']}` | {r['reason']} |")
 ```
 
-[02-screening](../analysis/02-screening.ipynb) stops with an error when a full-text exclusion has a reason code that is not in this list.
+[03-screening](../analysis/03-screening.ipynb) stops with an error when a full-text exclusion has a reason code that is not in this list.

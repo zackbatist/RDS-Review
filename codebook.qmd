@@ -5,7 +5,7 @@ jupyter: python3
 
 The codebook defines the charting form. It lists every variable charted for each included source of evidence, as PRISMA-ScR item 11 requires. The form is a draft and will be revised after piloting on a sample of sources.
 
-The form has two tables, both CSV files in `data/raw/`. The sources table has one row per included source. The factors table has one row per factor that a source reports, so a source with five factors has five rows there. The tables are linked by `source_id`. Closed variables take only the values listed below, in lowercase. This page and [03-charting](analysis/03-charting.ipynb) both read the variables from `codebook.yml`, so a change is made there once.
+The form has two tables, both CSV files in `data/raw/`. The sources table has one row per included source. The factors table has one row per factor that a source reports, so a source with five factors has five rows there. The tables are linked by `source_id`. Closed variables take only the values listed below, in lowercase. This page and [04-charting](analysis/04-charting.ipynb) both read the variables from `codebook.yml`, so a change is made there once.
 
 ```{python}
 #| echo: false
@@ -37,4 +37,4 @@ show("sources", "Sources")
 show("factors", "Factors")
 ```
 
-`03-charting.ipynb` stops with an error when a charted value is not allowed, a required cell is empty, or a `source_id` or `record_id` does not match the other files.
+`04-charting.ipynb` stops with an error when a charted value is not allowed, a required cell is empty, or a `source_id` or `record_id` does not match the other files.
