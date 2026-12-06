@@ -52,5 +52,5 @@ Two checklists apply. Download the fillable versions, complete them for the manu
 | 12 | Updates | [Search strategy](../search-strategy.qmd) |
 | 13 | Dates of searches | [Search strategy](../search-strategy.qmd) |
 | 14 | Peer review | [Search strategy](../search-strategy.qmd) |
-| 15 | Total records | [02-deduplication](../../analysis/02-deduplication.ipynb) |
+| 15 | Total records | [01-search](../../analysis/01-search.ipynb) |
 | 16 | Deduplication | [02-deduplication](../../analysis/02-deduplication.ipynb) |

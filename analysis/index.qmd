@@ -2,11 +2,12 @@
 title: "Analysis"
 ---
 
-Notebook 00 records the [search development](00_search-development/00-search-development.ipynb). It reads the files in `data/raw/search-development/` and writes its tables to `data/processed/search-development/`. Notebooks 02 to 05 turn the raw files into counts, tables, and figures. Each reads from `data/raw/` or `data/processed/` and writes only to `data/processed/`. No notebook changes a raw file. Deleting `data/processed/` and rerunning the notebooks in order rebuilds it.
+Notebook 00 records the [search development](00_search-development/00-search-development.ipynb). It reads the files in `data/raw/search-development/` and writes its tables to `data/processed/search-development/`. Notebook 01 runs the searches and writes the exports to `data/raw/search_exports/`. Notebooks 02 to 05 turn the raw files into counts, tables, and figures. Each reads from `data/raw/` or `data/processed/` and writes only to `data/processed/`. No notebook changes a raw file once it is written. Deleting `data/processed/` and rerunning the notebooks in order rebuilds it.
 
 | Notebook | Reads | Writes |
 |---|---|---|
 | [00 Search development](00_search-development/00-search-development.ipynb) | `raw/search-development/` | `processed/search-development/` |
+| [01 Search](01-search.ipynb) | The PubMed, Scopus and Web of Science APIs | `raw/search_exports/` |
 | [02 Deduplication](02-deduplication.ipynb) | `raw/search_exports/`, `raw/dedup_decisions.csv` (optional) | `processed/deduplicated_records.csv`, `processed/duplicate_groups.csv`, `processed/possible_duplicates.csv`, the identification counts in `processed/screening_counts.yaml` |
 | [03 Screening](03-screening.ipynb) | `processed/deduplicated_records.csv`, `raw/screening_exports/`, `codebook.yml` | The screening and inclusion counts in `processed/screening_counts.yaml`, `processed/included_reports.csv` |
 | [04 Charting](04-charting.ipynb) | `raw/included_sources_raw.csv`, `raw/included_factors_raw.csv`, `codebook.yml`, `processed/deduplicated_records.csv`, `processed/included_reports.csv` | `processed/included_sources_clean.csv`, `processed/included_factors_clean.csv`, `processed/bibliography.csv` |

@@ -48,6 +48,7 @@ website:
         href: analysis/index.qmd
         contents:
           - analysis/00_search-development/00-search-development.ipynb
+          - analysis/01-search.ipynb
           - analysis/02-deduplication.ipynb
           - analysis/03-screening.ipynb
           - analysis/04-charting.ipynb
