@@ -1,6 +1,1 @@
-PubMed sharing block: ("sharing data"[tiab:~5] OR "shared data"[tiab:~5] OR "share data"[tiab:~5] OR "shares data"[tiab:~5] OR "sharer data"[tiab:~5] OR "sharers data"[tiab:~5] OR "shareable data"[tiab:~5] OR "sharable data"[tiab:~5])
-78020 42925
-pubmed indexed 43 found 33
-scopus indexed 70 found 58
-web-of-science indexed 65 found 50
-at least one database: indexed 76 found 62
+74838 39839
