@@ -1,8 +1,6 @@
 ### Study Design
 
-This scoping review adopts the methodological framework initially outlined by @arksey2005 and further refined by @levac2010. It comprises six stages: (1) identifying the research questions; (2) identifying relevant studies; (3) selecting the studies; (4) charting the data; (5) collating, summarizing and reporting the results; and (6) consulting experts and stakeholders.
-We adhere to the PRISMA (Preferred Reporting Items for Systematic Review and Meta-Analyses) checklists; specifically, this protocol has been developed using PRISMA-P, and the completed reports will report using the PRISMA-ScR and PRISMA-S extensions.
-This protocol has been registered on Open Science Framework, and any deviations from the registered protocol will be documented in the final review.
+This scoping review adopts the methodological framework initially outlined by @arksey2005 and further refined by @levac2010. It comprises six stages: (1) identifying the research questions; (2) identifying relevant studies; (3) selecting the studies; (4) charting the data; (5) collating, summarizing and reporting the results; and (6) consulting experts and stakeholders. We adhere to the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) checklists; specifically, this protocol has been developed using PRISMA-P, and the completed reports will report using the PRISMA-ScR and PRISMA-S extensions. This protocol has been registered on Open Science Framework, and any deviations from the registered protocol will be documented in the final review.
 
 #### Step 1: Identifying the Research Questions
 
@@ -19,27 +17,32 @@ We used the population, concept, and context framework to formulate our research
 This helped us to refine the meanings of key concepts we employ.
 
 - Research data are data used for research, whether collected for a study or collected for another purpose and reused for research. Sources are excluded when they concern public health data, health systems data, or clinical care data used only for surveillance, service delivery, or patient care. However, sources that concern these data reused for research are eligible.
-- Data governance comprises the strategies and tools employed to identify, manage, and disseminate data [@leonelli2019]. This may include managing who has access to data, for what purposes, and under what conditions, including operationalization of these decisions througg data access committees, formal agreements, policies, and monitoring [@shabani2021].
+- Data governance comprises the strategies and tools employed to identify, manage, and disseminate data [@leonelli2019]. This may include managing who has access to data, for what purposes, and under what conditions, including operationalization of these decisions through data access committees, formal agreements, policies, and monitoring [@shabani2021].
 
 
 ##### Objectives and Research Questions
 
 The objective is to map the factors reported to influence the sharing of research data in health research, and to compare them with the factors reported for other fields. The following research questions (RQs) have been written to meet this objective:
 
-RQ1: Which factors (barriers, facilitators, and governance mechanisms) are reported to influence the sharing of research data in health research?
-RQ2: How can these factors be organized into a taxonomy suitable for annotating correspondence about data sharing?
-RQ3: How do the factors reported for health research differ from those reported for research in other fields?
+RQ1
+:   Which factors (barriers, facilitators, and governance mechanisms) are reported to influence the sharing of research data in health research?
+
+RQ2
+:   How can these factors be organized into a taxonomy suitable for annotating correspondence about data sharing?
+
+RQ3
+:   How do the factors reported for health research differ from those reported for research in other fields?
 
 
-#### Stage 2: Identifying Relevant Studies
+#### Step 2: Identifying Relevant Studies
 
 We developed our search strategy through an extensive search development process, following the method outlined by @hausner2012. We identify the sources included by @chawinga2019, a review with similar and adjacent scope, as known relevant sources for testing candidate queries. @chawinga2019 does not list its 105 included sources, so we rebuilt a list of 102 from its references, which was the maximum amount we could reasonably distinguish from ordinary sources used to support arguments addressed in their final report. Of the 102 sources, 85 have a DOI or PMID, and of these, 76 are in at least one of the three databases we use. The query’s terms are the outcome of tests against these sources, so 59 of 76 is not an independent measure of recall. Each test, with its code and files, is in the search development notebook in the project's repository [@batist2026].
 
 Of the 76 known sources in at least one of the three databases, 59 match the query. The relative recall against these sources is 0.78 (95% interval 0.67 to 0.86). Of the 17 that do not match, 14 predate the review’s period of 2015 to 2025. The known sources included in @chawinga2019 date from 2007 to 2018, so the recall figure is for work published up to 2018. Although the scope of their work is quite similar, @chawinga2019 selected their sources under criteria that differ from those employed for this review.
 
-A health sciences librarian reviewed the search approach on 27 October 2026 and completed a PRESS review (McGowan et al. 2016) of the final search strings on 27 November 2026. The librarian found no revisions needed for the Boolean and proximity operators, the text words, the syntax or the limits, and suggested adding MeSH headings to the PubMed research terms. We kept the PubMed string to text words to ensure consistency with the other databases that do not support MeSH headings. After the review, we changed the Scopus and Web of Science strings from every keyword field to titles, abstracts and author keywords, the fields PubMed's `[tiab]` searches.
+A health sciences librarian reviewed the search approach on 27 October 2026 and completed a PRESS review [@mcgowan2016] of the final search strings on 27 November 2026. The librarian found no revisions needed for the Boolean and proximity operators, the text words, the syntax or the limits, and suggested adding MeSH headings to the PubMed research terms. We kept the PubMed string to text words to ensure consistency with the other databases that do not support MeSH headings. After the review, we changed the Scopus and Web of Science strings from every keyword field to titles, abstracts and author keywords, the fields PubMed's `[tiab]` searches.
 
-As a result, one query runs in Scopus, Web of Science, and PubMed. Its terms are a form of share within five words of data, the phrase “open data” and the phrase “research data management”, each in the titles, abstracts or author keywords of records that contain research* or scienti*. The search covers sources published from 2015 to 2025 in English and French, with no document type filter, since all source types are eligible. The proximity term matches "data sharing" along with phrasings such as "sharing research data" and "sharing of health data". The two phrases match records on open data or research data management that lack such phrasings.
+As a result, one query runs in Scopus, Web of Science, and PubMed. Its terms are a form of share within five words of data, the phrase "open data" and the phrase "research data management", each in the titles, abstracts or author keywords of records that contain research\* or scienti\*. The search covers sources published from 2015 to 2025 in English and French, with no document type filter, since all source types are eligible. The proximity term matches "data sharing" along with phrasings such as "sharing research data" and "sharing of health data". The two phrases match records on open data or research data management that lack such phrasings.
 
 ```
 Title/abstract/author keywords: shar* NEAR/5 data OR "open data" OR "research data management"
@@ -61,7 +64,7 @@ PubMed's proximity search takes no truncation, so the PubMed string spells out e
 
 #### Step 3: Study Selection
 
-Records are deduplicated using the bib-dedupe Python library [@wagner2024]. The records are then screened on title and abstract in ASReview, and again on full text, against the screening guide. Counts of papers that pass through each screening phase are recorded in the flow diagram.
+Records are deduplicated using the bib-dedupe Python library [@wagner2024]. The records are then screened on title and abstract in ASReview, and again on full text, against the screening guide. Counts of sources that pass through each screening phase are recorded in the flow diagram.
 
 [Need a para on the de-duplication process]
 
@@ -92,7 +95,7 @@ Specific reasons are recorded for excluding a source at full text, following the
 | not-research-data | Concerns public health, health systems, or clinical care data used only for surveillance, service delivery, or patient care |
 | system-design |	Designs, builds or evaluates a specific system, product or service for sharing data |
 | language | Not in English or French |
-| date | Outside the date limit, if one is set |
+| date | Outside the date limit |
 | other | Any other reason, explained in a comment |
 
 : Terms used to report reasons for excluding a source. {#tbl-exclusion-terms}
@@ -115,7 +118,7 @@ As indicated in JBI guidance for scoping reviews [@peters2020], this review does
 
 No large language model makes eligibility, charting, or synthesis decisions. ASReview ranks records by predicted relevance, and the reviewers make every screening decision. The analysis reruns from the search exports without invoking any language model.
 
-We use OpenAlex’s field and subfield as suggested values for openalex_field and openalex_subfield. OpenAlex assigns these values with its own fine-tuned Qwen3-8B model, which OpenAlex trained on 2 million works whose topics it chose with Claude Opus 5.5 (OpenAlex 2026). We save the values OpenAlex returns with the date of the pull, which screeners confirm or correct while charting.
+We use OpenAlex’s field and subfield as suggested values for openalex_field and openalex_subfield. OpenAlex assigns these values with its own fine-tuned Qwen3-8B model, which OpenAlex trained on 2 million works whose topics it chose with Claude Opus 5.5 [@openalex2026]. We save the values OpenAlex returns with the date of the pull, which screeners confirm or correct while charting.
 
 A local large language model, Qwen3.8-27B, was used in search development, with a temperature of zero and a fixed seed. It was prompted to list the words in the title and abstract of each source included by @chawinga2019 that describe research data sharing, as a basis for the query's terms. The word lists and the prompt are in the search development notebook [@batist2026]. The Generative AI Disclosure section reports the use of Claude.
 
