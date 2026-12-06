@@ -6,15 +6,15 @@ This page records the search, as PRISMA-S requires [@rethlefsen2021]. The counts
 
 ## Query
 
-One query runs in Scopus, Web of Science, and PubMed. Its terms are a form of *share* within five words of *data*, the phrase "open data" and the phrase "research data management", each in the titles, abstracts or author keywords of records that contain *research\** or *scienti\**. The search covers sources published from 2015 to 2025 in English and French, with no document type filter. The counts below come from searches on 26 November 2026 in every keyword field, `TITLE-ABS-KEY` in Scopus and `TS=` in Web of Science, and change when the exports run.
+One query runs in Scopus, Web of Science, and PubMed. Its terms are a form of *share* within five words of *data*, the phrase "open data" and the phrase "research data management", each in the titles, abstracts or author keywords of records that contain *research\** or *scienti\**. The search covers sources published from 2015 to 2025 in English and French, with no document type filter. The counts below come from searches on 5 December 2026 in titles, abstracts and author keywords, and change when the exports run.
 
 | Database | Records | Known sources in the database | Matching the query |
 |:--|--:|--:|--:|
-| PubMed | 10,435 | 43 | 33 |
-| Scopus | 39,442 | 70 | 58 |
-| Web of Science | 28,143 | 65 | 50 |
-| **Total** | **78,020** | **76** | **62** |
-| Unique by DOI, or by title and year | 42,925 | | |
+| PubMed | 10,434 | 43 | 33 |
+| Scopus | 37,136 | 70 | 55 |
+| Web of Science | 27,268 | 65 | 50 |
+| **Total** | **74,838** | **76** | **59** |
+| Unique by DOI, or by title and year | 39,839 | | |
 
 Platforms and search dates for the exports are to be added.
 
@@ -30,9 +30,9 @@ Platforms and search dates for the exports are to be added.
 | (shar\* NEAR/5 data) AND (research\* OR scienti\*) | 9,271 | 31,681 | 22,770 | 63,722 |
 | **(shar\* NEAR/5 data OR "open data" OR "research data management") AND (research\* OR scienti\*)** | **10,435** | **39,442** | **28,143** | **78,020** |
 
-: Records for 2015 to 2025, before deduplication, on 25 November 2026. {#tbl-candidates tbl-colwidths="[64,9,9,9,9]"}
+: Records for 2015 to 2025, before deduplication, on 26 November 2026, in every keyword field. {#tbl-candidates tbl-colwidths="[64,9,9,9,9]"}
 
-**Results.** Of the 76 known sources in at least one of the three databases, 62 match the query. The relative recall against these sources is 0.82 (95% interval 0.71 to 0.89). Of the 14 that do not match, 12 predate the review's period of 2015 to 2025.
+**Results.** Of the 76 known sources in at least one of the three databases, 59 match the query. The relative recall against these sources is 0.78 (95% interval 0.67 to 0.86). Of the 17 that do not match, 14 predate the review's period of 2015 to 2025.
 
 **Limits.** The known sources date from 2007 to 2018, so the recall figure is for work published up to 2018. @chawinga2019 selected these sources under criteria that differ from this review's, and some fall outside its scope.
 
