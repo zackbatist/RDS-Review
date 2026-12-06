@@ -410,3 +410,9 @@ Search development is finished. Of the items listed here, five are done: the Art
 - **Strings.** Scopus uses `TITLE-ABS` and `AUTHKEY`, and Web of Science uses `TI=`, `AB=` and `AK=`. The PubMed string is unchanged.
 - **Not yet run.** The Web of Science Starter API does not support `AB=` or `AK=`, so runs 4 to 6 repeat with the exports once the Expanded API is approved. Until then, their figures and the search strategy page's counts come from the searches of 26 November 2026.
 - **Text.** Notebook 00's setup cell builds the new field codes, and its section introduction and query table give them. The supplement's setup cell restores `TITLE-ABS-KEY` and `TS=` for the exploratory runs. The search strategy page and the protocol's search section give the new fields and strings, and the search strategy page's peer review paragraph records the change.
+
+## Run 6 in titles, abstracts and author keywords, 5 December 2026
+
+- **Web of Science.** The Web of Science searches move to the Web of Science API Expanded, which supports `AB=`, `AK=` and `LA=`. The language limit now applies in Web of Science, as in Scopus and PubMed.
+- **Run 6 rerun.** On 5 December 2026, the query returns 10,434 records in PubMed, 37,136 in Scopus and 27,268 in Web of Science, 74,838 in all and 39,839 unique. Of the 76 known sources in at least one database, 59 match the query, against 62 on 26 November. Mbuagbaw et al. (2017), Nelson (2009), and Savage and Vickers (2009) no longer match. The relative recall is 0.78 (95% interval 0.67 to 0.86).
+- **Text.** Notebook 00's run 6, the search strategy page's counts table and results, and the protocol's search section give the figures of 5 December. Runs 4 and 5 and the search strategy page's candidates table keep the figures of 26 November, in every keyword field.
