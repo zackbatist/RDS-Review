@@ -30,10 +30,10 @@ Run `quarto publish gh-pages`.
 | `index.qmd`, `research-protocol.qmd`, `codebook.qmd` | Home page, protocol, and charting form |
 | `codebook.yml` | The charting variables, their allowed values, and the exclusion reason codes. The codebook page and the notebooks read it. |
 | `materials/` | Search strategy, screening guide, and checklists |
-| `data/raw/` | Search exports, screening exports, and charted data as entered, and in `search-development/` what the search development scripts and the local model return. Notebooks never change these. |
+| `data/raw/` | Search exports, which notebook 01 writes, screening exports, and charted data as entered, and in `search-development/` what the database APIs and the local model return to notebook 00. Notebooks never change these once written. |
 | `data/processed/` | Files written by the notebooks |
 | `analysis/` | The notebooks and their index page |
-| `analysis/00_search-development/` | Notebook 00, which records the search development and its outcomes, the scripts that call the database APIs, the scripts and prompts for the local model, and the log |
+| `analysis/00_search-development/` | Notebook 00, which records the search development and its outcomes, `search.py`, which its cells use to call the database APIs, the prompts for the local model, and the log |
 | `scripts/` | The launch script for a local language model |
 | `RDS-Review.bib`, `chicago-author-date.csl` | Bibliography and citation style |
 
