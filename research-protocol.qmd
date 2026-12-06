@@ -7,7 +7,7 @@ subtitle: "Factors Influencing the Sharing of Research Data in Health Research: 
 
 This review maps the factors reported to influence the sharing of research data in health research, including barriers, facilitators, and governance mechanisms.
 
-This review updates the 2019 review of research data sharing [@chawinga2019] with the scoping review methods of @cavallaro2026. The 2019 review shares this review's focus on research data sharing, which makes it a strong candidate for an update. It looks at differences across countries. This review looks at differences across research domains, with special attention on healthcare.
+The 2019 review of research data sharing [@chawinga2019] shares this review's focus and looks at differences across countries. This review looks at differences across research domains, with special attention on health research, and follows the scoping review methods of @cavallaro2026. The sources that @chawinga2019 included serve as the known relevant sources for testing the search.
 
 Earlier reviews address parts of this topic. Reviews in health and medical research examine incentives [@rowhanifarid2017], principles and norms [@kalkman2019], and governance mechanisms such as harmonized data access agreements [@saulnier2019]. Reviews in public health examine barriers to public health data sharing but exclude research data sharing [@vanpanhuis2014].
 
