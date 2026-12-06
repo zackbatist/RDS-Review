@@ -9,7 +9,7 @@ This website hosts the protocol, the codebook, the search and screening material
 
 | Page | Contents |
 |---|---|
-| [Research Protocol](research-protocol.qmd) | Background, questions, eligibility criteria, methods, and open decisions |
+| [Research Protocol](research-protocol.qmd) | Background, questions, eligibility criteria, and methods |
 | [Codebook](codebook.qmd) | The charting form, with each variable and its allowed values |
 | [Search strategy](materials/search-strategy.qmd) | Databases, search strings, dates, counts, and how the query was developed and tested |
 | [Screening guide](materials/screening-guide.qmd) | Screening stages, criteria, and exclusion reasons |
