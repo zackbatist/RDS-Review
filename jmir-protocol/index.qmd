@@ -74,6 +74,10 @@ format:
 
 ## Generative AI Disclosure
 
+The first author used Claude Opus 5.5 (Anthropic, `claude-opus-5-5`) through the claude.ai web application from 12 November 2026 to submission. From 12 November to 6 December 2026, he used it to generate the Python code in notebook 00 of the RDS-Review repository [@batist2026]. This code queries PubMed, Scopus and Web of Science, retrieves the identifiers and abstracts of the known sources, runs the local language models, counts candidate terms in the three databases, estimates the screening workload, and tests the query against the known sources. He reviewed and ran all of this code. The code, prompts and outputs are in the repository, and the search development reproduces from them without Claude.
+
+In preparing this manuscript, the first author used Claude to set out the requirements of JMIR Research Protocols and the items of PRISMA-P, to list the items and facts each section had to report with their locations in the repository, to identify errors and omissions in his drafts, and to check references and formatting. The authors chose the scope, the query, the eligibility criteria and the methods, wrote all text in this manuscript, and take full responsibility for its content.
+
 ## Abbreviations
 
 ## Multimedia Appendices
