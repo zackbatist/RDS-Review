@@ -3,7 +3,7 @@ import csv, json, os, random, re, time, datetime
 from pathlib import Path
 import requests
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw" / "search-development"
 PROCESSED = ROOT / "data" / "processed" / "search-development"
 PROCESSED_FILES = {"reference_sources.csv", "reference_sources_coded.csv", "counts.csv", "verdict.csv",
@@ -30,6 +30,16 @@ def _get(url, params=None, headers=None, pause=0.0, tries=4):
         time.sleep(pause)
         return r
     r.raise_for_status()
+
+
+# ---------- The final query ----------
+
+# The strings the exports run, with the date and language limits; run 6 in notebook 00 checks that they are the strings it measured.
+QUERY = {
+    'PubMed': '(((("sharing data"[tiab:~5] OR "shared data"[tiab:~5] OR "share data"[tiab:~5] OR "shares data"[tiab:~5] OR "sharer data"[tiab:~5] OR "sharers data"[tiab:~5] OR "shareable data"[tiab:~5] OR "sharable data"[tiab:~5]) OR ("open data"[tiab] OR "research data management"[tiab])) AND (research*[tiab] OR scienti*[tiab]))) AND 2015:2025[dp] AND (english[la] OR french[la])',
+    'Scopus': '((((TITLE-ABS(shar* W/5 data) OR AUTHKEY(shar* W/5 data)) OR (TITLE-ABS("open data") OR AUTHKEY("open data") OR TITLE-ABS("research data management") OR AUTHKEY("research data management"))) AND (TITLE-ABS(research*) OR AUTHKEY(research*) OR TITLE-ABS(scienti*) OR AUTHKEY(scienti*)))) AND PUBYEAR > 2014 AND PUBYEAR < 2026 AND LANGUAGE(english OR french)',
+    'Web of Science': '((((TI=(shar* NEAR/5 data) OR AB=(shar* NEAR/5 data) OR AK=(shar* NEAR/5 data)) OR (TI=("open data") OR AB=("open data") OR AK=("open data") OR TI=("research data management") OR AB=("research data management") OR AK=("research data management"))) AND (TI=(research*) OR AB=(research*) OR AK=(research*) OR TI=(scienti*) OR AB=(scienti*) OR AK=(scienti*)))) AND PY=(2015-2025) AND LA=(English OR French)',
+}
 
 
 # ---------- PubMed ----------
