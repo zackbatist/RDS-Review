@@ -13,5 +13,6 @@ print("  date limit:", scopus_count(f'TITLE-ABS-KEY("data sharing") AND {date_li
 print("  X-RateLimit-Remaining:", h.get("X-RateLimit-Remaining"), "of", h.get("X-RateLimit-Limit"))
 print("Web of Science")
 j = wos_search(f'TS=("data sharing") AND DO=({DOI})')
-print("  hits:", j["metadata"]["total"], [x.get("title") for x in j.get("hits", [])])
+recs = (j.get("Data", {}).get("Records", {}).get("records") or {}).get("REC") or []
+print("  hits:", j["QueryResult"]["RecordsFound"], [r["title"] for r in map(_wos_record, recs if isinstance(recs, list) else [recs])])
 print("  date limit:", wos_count(f'TS=("data sharing") AND {date_limit("Web of Science", 2007, 2014)}'))

@@ -115,29 +115,54 @@ def scopus_records(q, limit=None):
 
 
 # ---------- Web of Science ----------
-WS = "https://api.clarivate.com/apis/wos-starter/v1/documents"
+# The Expanded API, with short records (optionView=SR), which do not count against the yearly record quota.
+WS = "https://api.clarivate.com/api/wos"
 
 
-def wos_search(q, limit=50, page=1):
-    h = {"X-ApiKey": os.environ["WOS_API_KEY"]}
-    p = dict(db="WOS", q=q, limit=limit, page=page)
-    return _get(WS, p, h, pause=0.21).json()
+def wos_search(q, count=100, first=1):
+    h = {"X-ApiKey": os.environ["WOS_EXPANDED_API_KEY"]}
+    p = dict(databaseId="WOS", usrQuery=q, count=count, firstRecord=first, optionView="SR")
+    return _get(WS, p, h, pause=0.5).json()
 
 
 def wos_count(q):
-    return int(wos_search(q, limit=1)["metadata"]["total"])
+    return int(wos_search(q, count=0)["QueryResult"]["RecordsFound"])
+
+
+def _as_list(x):
+    return x if isinstance(x, list) else ([x] if x else [])
+
+
+def _wos_record(rec):
+    summary = rec.get("static_data", {}).get("summary", {})
+    title = next((t.get("content", "") for t in _as_list(summary.get("titles", {}).get("title"))
+                  if t.get("type") == "item"), "")
+    ids = _as_list(rec.get("dynamic_data", {}).get("cluster_related", {}).get("identifiers", {}).get("identifier"))
+    doi = next((str(i.get("value", "")) for i in ids if i.get("type") == "doi"), "") or \
+          next((str(i.get("value", "")) for i in ids if i.get("type") == "xref_doi"), "")
+    return dict(id=rec.get("UID", ""), doi=doi.lower(), title=title,
+                year=str(summary.get("pub_info", {}).get("pubyear", "")))
 
 
 def wos_records(q):
-    recs, page = [], 1
+    recs, first = [], 1
     while True:
-        j = wos_search(q, limit=50, page=page)
-        for h in j.get("hits", []):
-            recs.append(dict(id=h.get("uid", ""), doi=h.get("identifiers", {}).get("doi", "").lower(),
-                             title=h.get("title", ""), year=str(h.get("source", {}).get("publishYear", ""))))
-        if page * 50 >= j["metadata"]["total"] or not j.get("hits"):
+        j = wos_search(q, count=100, first=first)
+        total = int(j["QueryResult"]["RecordsFound"])
+        page = _as_list((j.get("Data", {}).get("Records", {}).get("records") or {}).get("REC"))
+        recs += [_wos_record(r) for r in page]
+        first += 100
+        if not page or first > total:
             return recs
-        page += 1
+
+# The Starter API, which the exploratory runs in notebook 00's supplement used.
+WS_STARTER = "https://api.clarivate.com/apis/wos-starter/v1/documents"
+
+
+def wos_starter_search(q, limit=50, page=1):
+    h = {"X-ApiKey": os.environ["WOS_API_KEY"]}
+    p = dict(db="WOS", q=q, limit=limit, page=page)
+    return _get(WS_STARTER, p, h, pause=0.21).json()
 
 
 # ---------- database-neutral wrappers ----------
