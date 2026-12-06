@@ -29,4 +29,4 @@ Install Quarto and the Python packages in `requirements.txt`. Then render one no
 quarto render analysis/02-deduplication.ipynb
 ```
 
-The site is set to `freeze: true`, so a full `quarto render` reuses the stored results in `_freeze/` and does not rerun the notebooks. After the data change, render the affected notebooks explicitly. A change to `codebook.yml` also needs `quarto render codebook.qmd` and `quarto render materials/screening-guide.qmd`, which print it. Commit `_freeze/` so the site builds without rerunning them.
+The site is set to `freeze: true`, so a full `quarto render` reuses the stored results in `_freeze/` and does not rerun the notebooks. After the data change, render the affected notebooks explicitly. A change to `codebook.yml` also needs `quarto render codebook.qmd` and `quarto render materials/screening-guide.qmd`, which print it. `_freeze/` stays out of the repository, so a new clone reruns the notebooks on its first full render.
