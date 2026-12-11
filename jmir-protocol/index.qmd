@@ -27,7 +27,7 @@ abstract: |
 date: last-modified
 date-format: long
 bibliography: ../RDS-Review.bib
-csl: ../journal-of-medical-internet-research.csl
+csl: ../chicago-author-date.csl
 lang: en-CA
 format:
   html: default
