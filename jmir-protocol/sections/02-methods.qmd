@@ -45,9 +45,11 @@ A health sciences librarian reviewed the search approach on 27 October 2026 and 
 As a result, one query runs in Scopus, Web of Science, and PubMed. Its terms are a form of share within five words of data, the phrase "open data" and the phrase "research data management", each in the titles, abstracts or author keywords of records that contain research\* or scienti\*. The search covers sources published from 2015 to 2025 in English and French, with no document type filter, since all source types are eligible. The proximity term matches "data sharing" along with phrasings such as "sharing research data" and "sharing of health data". The two phrases match records on open data or research data management that lack such phrasings.
 
 ```
-Title/abstract/author keywords: shar* NEAR/5 data OR "open data" OR "research data management"
+Titles, abstracts or author keywords:
+  shar* NEAR/5 data OR "open data" OR "research data management"
 AND
-Title/abstract/author keywords: research* OR scienti*
+Titles, abstracts or author keywords:
+  research* OR scienti*
 Limits: published 2015 to 2025; English or French
 ```
 
